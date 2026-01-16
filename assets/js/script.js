@@ -1,5 +1,8 @@
-const btn_Click = document.getElementById("btnClick");
+const resultado = document.getElementById("result");
+resultado.textContent = "jqahsgdljkhawgssdljkahj";
+const input = document.getElementById("name");
 
-btn_Click.addEventListener("click", () => {
-  console.log("click");
-});
+
+input.addEventListener("input", (e)=>{
+ resultado.textContent=input.value
+})
